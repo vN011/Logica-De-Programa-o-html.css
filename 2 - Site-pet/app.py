@@ -14,6 +14,22 @@ def atualizar_data():
 def index():
     return render_template("index.html")
 
+@app.route("/produtos")
+def produtos():
+    return render_template("produtos.html")
+
+@app.route("/servicos")
+def servicos():
+    return render_template("servicos.html")
+
+@app.route("/sobre")
+def sobre():
+    return render_template("sobre.html")
+
+
+
+
+
 # Faz o app.py Funcionar
 if __name__ == "__main__":
     app.run(debug=True)
